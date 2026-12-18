@@ -4,10 +4,10 @@ const list = document.querySelector("#todoList");
 
 form.addEventListener("submit", (e) => {
   e.preventDefault();
-  
-  if (task === "") return;  //If the task is empty, stop the function immediately.
 
-  const task = input.value;             // input.value.trim()  you can use this also for removes spaces from the beginning and end:  eg : "   Learn JavaScript   "
+  const task = input.value.trim();
+
+  if (task === "") return;
 
   const li = document.createElement("li");
 
